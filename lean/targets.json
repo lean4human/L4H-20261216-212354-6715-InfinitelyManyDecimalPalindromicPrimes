@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-212354-6715-InfinitelyManyDecimalPalindromicPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e0cc20999c308603c7871e577483b43311b8b7a14a2c1db52a9d78e125ba0ef3",
+      "source": {
+        "revision": "0d483f921f385a747f9e597dd3f851410640265d",
+        "path": "README.md",
+        "sha256": "c82d7f4141703d28667250507daa12bb65adc91ada5b4d76e0a6d963b113b0cf",
+        "authors": [
+          "William D. Banks",
+          "Derrick N. Hart",
+          "Mayumi Sakata"
+        ],
+        "locator": "Section 6, p. 867, last sentence before the acknowledgments. The fixed question is the base-ten case.",
+        "prior_credit": "The listed authors are the authors of the cited text. The first proposer and first proposal date are unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "A prime number $p$ is a decimal palindromic prime if its usual base-$10$ digit expansion reads the same in both directions. Are there infinitely many decimal palindromic primes?",
+          "title": "Infinitude of decimal palindromic primes",
+          "value": "The target fixes decimal digit symmetry and primality in one proposition, so a proof or a disproof settles the same infinitude question."
+        },
+        "zh": {
+          "statement": "若素数 $p$ 的通常 $10$ 进制表示从左往右与从右往左读完全相同，就称 $p$ 为十进制回文素数。十进制回文素数有无穷多个吗？",
+          "title": "十进制回文素数的无穷性问题",
+          "value": "将十进制数字对称和素性写入同一个命题，使证明或否证都直接回答回文素数是否无穷多。"
+        }
+      }
+    }
+  }
 }
